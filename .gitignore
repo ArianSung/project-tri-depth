@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Data files (calibration and measurements)
+data/calibration/*.pkl
+data/calibration/*.npz
+data/measurements/*.csv
+data/measurements/*.json
+data/measurements/*.xlsx
+
+# Keep directory structure but ignore contents
+data/calibration/.gitkeep
+data/measurements/.gitkeep
+
+# Images and videos
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.avi
+*.mp4
+*.mov
+
+# Except example images
+!docs/images/*.png
+!docs/images/*.jpg
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Compiled files
+*.pyc
+*.pyo
+*.pyd
+.so
